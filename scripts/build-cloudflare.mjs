@@ -22,6 +22,6 @@ const lines = [
   '  Cache-Control: public, max-age=0, must-revalidate, no-transform',
   '/_next/static/*',
   '  ! Cache-Control',
-  '  Cache-Control: public, max-age=31536000, immutable',
+  '  Cache-Control: public, max-age=600',
 ];
 writeFileSync('out/_headers', lines.join('\n') + '\n');
