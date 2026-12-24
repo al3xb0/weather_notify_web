@@ -188,9 +188,10 @@ test project, so a copy change cannot fail CI over a stale image.
 
 ## Deployment
 
-Deploy to **Vercel**: import the repo, set `NEXT_PUBLIC_API_URL` and
-`NEXT_PUBLIC_VAPID_PUBLIC_KEY` in project settings, and ship. A `Dockerfile`
-(Next.js standalone output) is included for self-hosting alongside the backend.
+The live site runs on **Cloudflare Workers** as static files: connect the repo, set
+the build command to `npm run build:cloudflare` and the deploy command to
+`npx wrangler deploy`. The public API URL and VAPID key are in `.env.production`.
+For self-hosting, the `Dockerfile` builds the standalone Next.js server.
 
 ## Forking this
 
