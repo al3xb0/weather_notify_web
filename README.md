@@ -207,4 +207,4 @@ variables → Actions → Variables) rather than editing the workflow.
 
 ---
 
-Created by [Aliaksei Konyshau](https://www.al-gres.com/).
+Created by [Aliaksei Konyshau](https://dev.al-gres.com/).
