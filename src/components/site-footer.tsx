@@ -16,7 +16,7 @@ export function SiteFooter() {
         <p className="text-xs text-ink-dim">
           Created by{' '}
           <a
-            href="https://www.al-gres.com/"
+            href="https://dev.al-gres.com/"
             target="_blank"
             rel="noopener noreferrer"
             className="font-medium text-ink-dim underline-offset-4 transition-colors hover:text-sky-400 hover:underline"
